@@ -21,11 +21,39 @@
             padding: 0;
             line-height: 1.6;
         }
+        
+        /* Added relative positioning to header to anchor the top nav */
         header {
+            position: relative; 
             text-align: center;
             padding: 4rem 2rem;
             border-bottom: 1px solid #333;
         }
+
+        /* New styles for the top navigation and login button */
+        .top-nav {
+            position: absolute;
+            top: 1.5rem;
+            right: 2rem;
+        }
+        .login-btn {
+            background-color: transparent;
+            color: var(--accent-blue);
+            border: 1px solid var(--accent-blue);
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+        .login-btn:hover {
+            background-color: var(--accent-blue);
+            color: #000;
+            box-shadow: 0 0 10px var(--accent-glow);
+        }
+
         h1 {
             font-size: 3rem;
             color: #ffffff;
@@ -140,9 +168,13 @@
 <body>
 
     <header>
+        <div class="top-nav">
+            <a href="login.html" class="login-btn">Staff Login</a>
+        </div>
+
         <h1>Project Nord0</h1>
         <div class="subtitle">Decimating the power, water, and silicon demands of modern networking through proprietary Free-Space Optics.</div>
-        <img src="hero.jpg" alt="Nord0 Speed of Light" class="hero-image">
+        <img src="hero.jpg" alt="Speed of Light" class="hero-image">
     </header>
 
     <div class="container">
@@ -150,19 +182,19 @@
         <p>The global data infrastructure paradigm is approaching a hard physical limit. Driven by the explosive growth of high-density cloud computing, traditional binary networking is running out of thermal and electrical runway. To increase throughput, networks must switch electrical states billions of times per second, generating extreme heat and requiring massive, water-intensive HVAC cooling systems.</p>
 
         <h2>The Photonic Shift: The m107 Protocol</h2>
-        <p>Project Nord0 solves the thermal wall by changing the medium of transmission from electrons to photons. Rather than sending electrical pulses through physical wires, Nord0 nodes transmit data through the air using targeted light pulses.</p>
+        <p>Project Nord0 solves the thermal wall by changing the medium of transmission from electrons to photons. Rather than sending electrical pulses through physical wires, nodes transmit data through the air using targeted light pulses.</p>
         
         <div class="diagram-section">
             <img src="diagram1.jpg" alt="Data Density Comparison" class="diagram-img">
-            <div class="caption">Figure 1: Comparison of traditional binary electrical signaling versus the Nord0 m107 optical modulation protocol. By utilizing multi-state amplitude modulation, Nord0 achieves significantly higher data density per transmission event.</div>
+            <div class="caption">Figure 1: Comparison of traditional binary electrical signaling versus the optical modulation protocol. By utilizing multi-state amplitude modulation, significantly higher data density per transmission event is achieved.</div>
         </div>
 
-        <h2>The Three Pillars of Nord0</h2>
-        <p>Transitioning local network infrastructure from advanced silicon switches to Nord0 optical nodes yields three compounding macro-economic benefits.</p>
+        <h2>The Three Pillars</h2>
+        <p>Transitioning local network infrastructure from advanced silicon switches to optical nodes yields three compounding macro-economic benefits.</p>
 
         <div class="diagram-section">
             <img src="diagram2.jpg" alt="Environmental Impact" class="diagram-img">
-            <div class="caption">Figure 2: Infrastructure comparison. The Nord0 passive optical node operates on low-voltage photonics, eliminating thermal infrastructure and enabling 100% passive ambient cooling.</div>
+            <div class="caption">Figure 2: Infrastructure comparison. The passive optical node operates on low-voltage photonics, eliminating thermal infrastructure and enabling 100% passive ambient cooling.</div>
             <ul>
                 <li><strong>Decimation of Power Draw:</strong> Photonic transmission requires a fraction of the wattage of electrical RF switching.</li>
                 <li><strong>Eliminating Water Cooling:</strong> Thermal output approaches zero, returning billions of gallons of water to the global supply.</li>
@@ -171,11 +203,11 @@
         </div>
 
         <h2>Security Through Physics</h2>
-        <p>Beyond environmental sustainability, Nord0 offers unparalleled sovereign security. Traditional Wi-Fi and RF networks radiate signals spherically, making them vulnerable to invisible interception. Nord0 operates on a strict line-of-sight optical bridge.</p>
+        <p>Beyond environmental sustainability, the architecture offers unparalleled sovereign security. Traditional Wi-Fi and RF networks radiate signals spherically, making them vulnerable to invisible interception. The system operates on a strict line-of-sight optical bridge.</p>
 
         <div class="diagram-section">
             <img src="diagram3.jpg" alt="Sovereign Security Model" class="diagram-img">
-            <div class="caption">Figure 3: The Sovereign Air-Gap. The Nord0 architecture ensures data cannot be intercepted without physically breaching the secure perimeter and interrupting the connection.</div>
+            <div class="caption">Figure 3: The Sovereign Air-Gap. The architecture ensures data cannot be intercepted without physically breaching the secure perimeter and interrupting the connection.</div>
         </div>
 
         <div style="text-align: center; margin-top: 4rem;">
@@ -186,12 +218,12 @@
                 <input type="email" name="email" class="email-input" placeholder="Enter your email address..." required>
                 <button type="submit" class="cta-button" style="margin-top: 0; margin-bottom: 1rem;">NOTIFY ME</button>
             </form>
-            <div class="micro-text">Get notified the exact moment the Nord0 crowdfunding campaign goes live. No spam, ever.</div>
+            <div class="micro-text">Get notified the exact moment the crowdfunding campaign goes live. No spam, ever.</div>
         </div>
     </div>
 
     <footer>
-        &copy; 2026 Project Nord0. All Rights Reserved. Air-Gapped & Sovereign.
+        &copy; 2026. All Rights Reserved. Air-Gapped & Sovereign.
     </footer>
 
 </body>
